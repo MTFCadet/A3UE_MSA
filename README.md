@@ -1,16 +1,18 @@
-A3UE_MSA
+[A3UE] MSA Green Sea Crisis Factions
 =======
 
-**Arma ]|[ Antistasi Ultimate Blank Extender Template**
+**Arma 3]|[ Antistasi Ultimate Faction Extender**
 
-Describe what your extender does.
+Factions of the Green Sea Crisis circa 2014 for personal use. Might link required external mods later :)
 
 Usage
 -----
 
-Tell people how functionality of your extender works.
+See above
 
 Authors
 ---
 
-* You beautiful human
+* MTFCadet
+* Atmo Spirax
+* The Voices
