@@ -4,17 +4,35 @@
         <Key ID="str_a3ue_msa_msa_factions_descriptioncdf">
             <English>The CDF are the primary land, sea, and air defence force of Chernarus. Although the CDF lacks access to the modern, advanced equipment of modern Western armies and has only a burgeoning dedicated special operations force, it retains a significant stockpile of conventional hardware carried over from their days as a former Soviet territory.</English>
         </Key>
+        <Key ID="str_a3ue_msa_msa_factions_descriptionchdkz">
+            <English>The ChDKZ is a pro-Russian, Chernarussian separatist group that was formed from the Solnichniy-based Working Man's Defence Alliance (WMDA).</English>
+        </Key>
+        <Key ID="str_a3ue_msa_msa_factions_descriptionnapa">
+            <English>An underground Chernarussian nationalist movement that firmly opposes Russian influence in Chernarus. Though they lack advanced weaponry and a dedicated aviation force, their knowledge of the South Zagorian countryside, military expertise from ex-CDF members, and an extensive network of embedded fighters/civilian collaborators amongst almost every village in the region, has made them a serious threat to both the ChDKZ and government forces.</English>
+        </Key>
         <Key ID="str_a3ue_msa_msa_factions_descriptionruaf">
             <English>Established after the dissolution of the U.S.S.R. and the Soviet Armed Forces at the end of the Cold War, the Russian Armed Forces is its spiritual successor in all but name.</English>
         </Key>
         <Key ID="str_a3ue_msa_msa_factions_namecdf">
             <English>Chernarussian Defence Forces</English>
         </Key>
+        <Key ID="str_a3ue_msa_msa_factions_namechdkz">
+            <English>Chernarussian Movement of the Red Star</English>
+        </Key>
+        <Key ID="str_a3ue_msa_msa_factions_namenapa">
+            <English>National Party</English>
+        </Key>
         <Key ID="str_a3ue_msa_msa_factions_nameruaf">
             <English>Armed Forces of the Russian Federation</English>
         </Key>
         <Key ID="str_a3ue_msa_msa_factions_nameshortcdf">
             <English>CDF</English>
+        </Key>
+        <Key ID="str_a3ue_msa_msa_factions_nameshortchdkz">
+            <English>ChDKZ</English>
+        </Key>
+        <Key ID="str_a3ue_msa_msa_factions_nameshortnapa">
+            <English>NAPA</English>
         </Key>
         <Key ID="str_a3ue_msa_msa_factions_nameshortruaf">
             <English>RUAF</English>
