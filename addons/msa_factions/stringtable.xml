@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="A3UE_MSA">
+    <Package name="msa_factions">
+        <Key ID="str_a3ue_msa_msa_factions_descriptioncdf">
+            <English>The CDF are the primary land, sea, and air defence force of Chernarus. Although the CDF lacks access to the modern, advanced equipment of modern Western armies and has only a burgeoning dedicated special operations force, it retains a significant stockpile of conventional hardware carried over from their days as a former Soviet territory.</English>
+        </Key>
+        <Key ID="str_a3ue_msa_msa_factions_descriptionruaf">
+            <English>Established after the dissolution of the U.S.S.R. and the Soviet Armed Forces at the end of the Cold War, the Russian Armed Forces is its spiritual successor in all but name.</English>
+        </Key>
+        <Key ID="str_a3ue_msa_msa_factions_namecdf">
+            <English>Chernarussian Defence Forces</English>
+        </Key>
+        <Key ID="str_a3ue_msa_msa_factions_nameruaf">
+            <English>Armed Forces of the Russian Federation</English>
+        </Key>
+        <Key ID="str_a3ue_msa_msa_factions_nameshortcdf">
+            <English>CDF</English>
+        </Key>
+        <Key ID="str_a3ue_msa_msa_factions_nameshortruaf">
+            <English>RUAF</English>
+        </Key>
+    </Package>
+</Project>

@@ -1,0 +1,14 @@
+name = "[A3UE] MSA Green Sea Crisis Factions";
+picture = "rhsgref\addons\rhsgref_main\data\rhs_logo_ca.paa";
+actionName = "Website";
+action = "https://github.com/Antistasi-Ultimate-Community/a3ue-blank-template";
+description = "A3AU faction extender based on Makarov's MMM and MSA mods.";
+logo = "rhsgref\addons\rhsgref_main\data\rhs_logo_ca.paa";
+logoOver = "rhsgref\addons\rhsgref_main\data\rhs_logo_ca.paa";
+tooltip = "[A3UE] MSA Green Sea Crisis Factions";
+tooltipOwned = "[A3UE] MSA Green Sea Crisis Factions Owned";
+overview = "Good morning Kanye.";
+author = "MTF Cadet";
+overviewPicture = "rhsgref\addons\rhsgref_main\data\rhs_logo_ca.paa";
+overviewText = "[A3UE] MSA Green Sea Crisis Factions overviewText";
+overviewFootnote = "<br /><br /><t color='#999999'>This content is under Arma Public License Share Alike (APL-SA) License.<br />Press <t /><t color='#19d3ff'>Left Shift + P<t /><t color='#999999'> to open the store page for more information.<t />";
