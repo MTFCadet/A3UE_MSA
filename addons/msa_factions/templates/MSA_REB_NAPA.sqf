@@ -1,5 +1,5 @@
 #include "..\script_component.hpp"
-#pragma hemtt ignore_variables ["_fnc_createLoadoutData","_fnc_generateAndSaveUnitsToTemplate","_fnc_saveToTemplate"]
+#pragma hemtt ignore_variables ["_fnc_createLoadoutData","_fnc_generateAndSaveUnitsToTemplate","_fnc_saveNames","_fnc_saveToTemplate"]
 
 ///////////////////////////
 //   Rebel Information   //

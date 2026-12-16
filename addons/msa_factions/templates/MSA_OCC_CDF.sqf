@@ -1,5 +1,5 @@
 #include "..\script_component.hpp"
-#pragma hemtt ignore_variables ["_fnc_createLoadoutData","_fnc_generateAndSaveUnitsToTemplate","_fnc_saveToTemplate"]
+#pragma hemtt ignore_variables ["_fnc_copyLoadoutData","_fnc_createLoadoutData","_fnc_generateAndSaveUnitsToTemplate","_fnc_saveNames","_fnc_saveToTemplate"]
 
 //////////////////////////
 //   Side Information   //
@@ -584,7 +584,7 @@ _militiaLoadoutData set ["sniperRifles", [
 ["AHA_PTRS41", "", "", "", ["5rnd_SnipexAlligator_B32"], [], ""], 1
 ]];
 _militiaLoadoutData set ["sidearms", ["rhs_weap_makarov_pm", "rhs_weap_tt33", "ColtM1917R"]];
-_militiaLoadoutData set ["antiInfantryGrenades", ["MMM_grenade_F1", 1, "MMM_grenade_RG42", 2, "MMM_grenade_RGD33", 2, "MMM_grenade_RGD33s", 2, "MMM_grenade_RPG43", 1, "MMM_grenade_TM62M", 0.5]];
+_militiaLoadoutData set ["antiInfantryGrenades", ["MMM_grenade_F1", "MMM_grenade_F1", "MMM_grenade_RG42", "MMM_grenade_RG42", "MMM_grenade_RG42", "MMM_grenade_RG42", "MMM_grenade_RGD33", "MMM_grenade_RGD33",  "MMM_grenade_RGD33", "MMM_grenade_RGD33", "MMM_grenade_RGD33s", "MMM_grenade_RGD33s", "MMM_grenade_RGD33s", "MMM_grenade_RGD33s", "MMM_grenade_RPG43", "MMM_grenade_RPG43", "MMM_grenade_TM62M"]];
 
 //////////////////////////
 //    Misc Loadouts     //
